@@ -1,0 +1,14 @@
+name: RDP Setup
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v3
+
+      - name: Start RDP
+        run: echo "RDP is running"
